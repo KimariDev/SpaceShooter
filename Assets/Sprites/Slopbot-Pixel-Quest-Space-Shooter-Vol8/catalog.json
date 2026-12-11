@@ -1,0 +1,562 @@
+{
+ "pack": "Slopbot Pixel Quest \u2013 Space Shooter (Vol. 8)",
+ "sprites": {
+  "ship_sunny_0": {
+   "file": "sprites_1x/ships/ship_sunny_thrust0.png",
+   "size": [
+    16,
+    16
+   ]
+  },
+  "ship_sunny_1": {
+   "file": "sprites_1x/ships/ship_sunny_thrust1.png",
+   "size": [
+    16,
+    16
+   ]
+  },
+  "ship_sky_0": {
+   "file": "sprites_1x/ships/ship_sky_thrust0.png",
+   "size": [
+    16,
+    16
+   ]
+  },
+  "ship_sky_1": {
+   "file": "sprites_1x/ships/ship_sky_thrust1.png",
+   "size": [
+    16,
+    16
+   ]
+  },
+  "ship_mint_0": {
+   "file": "sprites_1x/ships/ship_mint_thrust0.png",
+   "size": [
+    16,
+    16
+   ]
+  },
+  "ship_mint_1": {
+   "file": "sprites_1x/ships/ship_mint_thrust1.png",
+   "size": [
+    16,
+    16
+   ]
+  },
+  "enemy_bug": {
+   "file": "sprites_1x/enemies/enemy_bug.png",
+   "size": [
+    16,
+    16
+   ]
+  },
+  "enemy_saucer": {
+   "file": "sprites_1x/enemies/enemy_saucer.png",
+   "size": [
+    16,
+    16
+   ]
+  },
+  "enemy_dart": {
+   "file": "sprites_1x/enemies/enemy_dart.png",
+   "size": [
+    16,
+    16
+   ]
+  },
+  "enemy_squid": {
+   "file": "sprites_1x/enemies/enemy_squid.png",
+   "size": [
+    16,
+    16
+   ]
+  },
+  "enemy_mine": {
+   "file": "sprites_1x/enemies/enemy_mine.png",
+   "size": [
+    16,
+    16
+   ]
+  },
+  "enemy_jelly": {
+   "file": "sprites_1x/enemies/enemy_jelly.png",
+   "size": [
+    16,
+    16
+   ]
+  },
+  "boss": {
+   "file": "sprites_1x/enemies/boss_mothership.png",
+   "size": [
+    32,
+    32
+   ]
+  },
+  "bullet_orb_yellow": {
+   "file": "sprites_1x/bullets/orb_yellow.png",
+   "size": [
+    8,
+    8
+   ]
+  },
+  "bullet_orb_cyan": {
+   "file": "sprites_1x/bullets/orb_cyan.png",
+   "size": [
+    8,
+    8
+   ]
+  },
+  "bullet_orb_pink": {
+   "file": "sprites_1x/bullets/orb_pink.png",
+   "size": [
+    8,
+    8
+   ]
+  },
+  "bullet_orb_mint": {
+   "file": "sprites_1x/bullets/orb_mint.png",
+   "size": [
+    8,
+    8
+   ]
+  },
+  "bullet_laser_yellow": {
+   "file": "sprites_1x/bullets/laser_yellow.png",
+   "size": [
+    8,
+    8
+   ]
+  },
+  "bullet_laser_cyan": {
+   "file": "sprites_1x/bullets/laser_cyan.png",
+   "size": [
+    8,
+    8
+   ]
+  },
+  "bullet_laser_pink": {
+   "file": "sprites_1x/bullets/laser_pink.png",
+   "size": [
+    8,
+    8
+   ]
+  },
+  "bullet_missile_yellow": {
+   "file": "sprites_1x/bullets/missile_yellow.png",
+   "size": [
+    8,
+    8
+   ]
+  },
+  "bullet_missile_cyan": {
+   "file": "sprites_1x/bullets/missile_cyan.png",
+   "size": [
+    8,
+    8
+   ]
+  },
+  "bullet_missile_pink": {
+   "file": "sprites_1x/bullets/missile_pink.png",
+   "size": [
+    8,
+    8
+   ]
+  },
+  "bullet_missile_mint": {
+   "file": "sprites_1x/bullets/missile_mint.png",
+   "size": [
+    8,
+    8
+   ]
+  },
+  "bullet_spark_yellow": {
+   "file": "sprites_1x/bullets/spark_yellow.png",
+   "size": [
+    8,
+    8
+   ]
+  },
+  "bullet_spark_cyan": {
+   "file": "sprites_1x/bullets/spark_cyan.png",
+   "size": [
+    8,
+    8
+   ]
+  },
+  "bullet_spark_pink": {
+   "file": "sprites_1x/bullets/spark_pink.png",
+   "size": [
+    8,
+    8
+   ]
+  },
+  "bullet_spark_mint": {
+   "file": "sprites_1x/bullets/spark_mint.png",
+   "size": [
+    8,
+    8
+   ]
+  },
+  "bullet_ring_yellow": {
+   "file": "sprites_1x/bullets/ring_yellow.png",
+   "size": [
+    8,
+    8
+   ]
+  },
+  "bullet_ring_cyan": {
+   "file": "sprites_1x/bullets/ring_cyan.png",
+   "size": [
+    8,
+    8
+   ]
+  },
+  "bullet_ring_pink": {
+   "file": "sprites_1x/bullets/ring_pink.png",
+   "size": [
+    8,
+    8
+   ]
+  },
+  "bullet_ring_mint": {
+   "file": "sprites_1x/bullets/ring_mint.png",
+   "size": [
+    8,
+    8
+   ]
+  },
+  "power_heart_0": {
+   "file": "sprites_1x/powerups/heart_0.png",
+   "size": [
+    16,
+    16
+   ]
+  },
+  "power_heart_1": {
+   "file": "sprites_1x/powerups/heart_1.png",
+   "size": [
+    16,
+    16
+   ]
+  },
+  "power_bolt_0": {
+   "file": "sprites_1x/powerups/bolt_0.png",
+   "size": [
+    16,
+    16
+   ]
+  },
+  "power_bolt_1": {
+   "file": "sprites_1x/powerups/bolt_1.png",
+   "size": [
+    16,
+    16
+   ]
+  },
+  "power_spread_0": {
+   "file": "sprites_1x/powerups/spread_0.png",
+   "size": [
+    16,
+    16
+   ]
+  },
+  "power_spread_1": {
+   "file": "sprites_1x/powerups/spread_1.png",
+   "size": [
+    16,
+    16
+   ]
+  },
+  "power_star_0": {
+   "file": "sprites_1x/powerups/star_0.png",
+   "size": [
+    16,
+    16
+   ]
+  },
+  "power_star_1": {
+   "file": "sprites_1x/powerups/star_1.png",
+   "size": [
+    16,
+    16
+   ]
+  },
+  "power_shield_0": {
+   "file": "sprites_1x/powerups/shield_0.png",
+   "size": [
+    16,
+    16
+   ]
+  },
+  "power_shield_1": {
+   "file": "sprites_1x/powerups/shield_1.png",
+   "size": [
+    16,
+    16
+   ]
+  },
+  "power_bomb_0": {
+   "file": "sprites_1x/powerups/bomb_0.png",
+   "size": [
+    16,
+    16
+   ]
+  },
+  "power_bomb_1": {
+   "file": "sprites_1x/powerups/bomb_1.png",
+   "size": [
+    16,
+    16
+   ]
+  },
+  "boom16_0": {
+   "file": "sprites_1x/fx/explosion16_0.png",
+   "size": [
+    16,
+    16
+   ]
+  },
+  "boom32_0": {
+   "file": "sprites_1x/fx/explosion32_0.png",
+   "size": [
+    32,
+    32
+   ]
+  },
+  "boom16_1": {
+   "file": "sprites_1x/fx/explosion16_1.png",
+   "size": [
+    16,
+    16
+   ]
+  },
+  "boom32_1": {
+   "file": "sprites_1x/fx/explosion32_1.png",
+   "size": [
+    32,
+    32
+   ]
+  },
+  "boom16_2": {
+   "file": "sprites_1x/fx/explosion16_2.png",
+   "size": [
+    16,
+    16
+   ]
+  },
+  "boom32_2": {
+   "file": "sprites_1x/fx/explosion32_2.png",
+   "size": [
+    32,
+    32
+   ]
+  },
+  "boom16_3": {
+   "file": "sprites_1x/fx/explosion16_3.png",
+   "size": [
+    16,
+    16
+   ]
+  },
+  "boom32_3": {
+   "file": "sprites_1x/fx/explosion32_3.png",
+   "size": [
+    32,
+    32
+   ]
+  },
+  "boom16_4": {
+   "file": "sprites_1x/fx/explosion16_4.png",
+   "size": [
+    16,
+    16
+   ]
+  },
+  "boom32_4": {
+   "file": "sprites_1x/fx/explosion32_4.png",
+   "size": [
+    32,
+    32
+   ]
+  },
+  "boom16_5": {
+   "file": "sprites_1x/fx/explosion16_5.png",
+   "size": [
+    16,
+    16
+   ]
+  },
+  "boom32_5": {
+   "file": "sprites_1x/fx/explosion32_5.png",
+   "size": [
+    32,
+    32
+   ]
+  },
+  "rock32_0": {
+   "file": "sprites_1x/asteroids/asteroid_big_0.png",
+   "size": [
+    32,
+    32
+   ]
+  },
+  "rock16_0": {
+   "file": "sprites_1x/asteroids/asteroid_med_0.png",
+   "size": [
+    16,
+    16
+   ]
+  },
+  "rock8_0": {
+   "file": "sprites_1x/asteroids/asteroid_small_0.png",
+   "size": [
+    8,
+    8
+   ]
+  },
+  "rock32_1": {
+   "file": "sprites_1x/asteroids/asteroid_big_1.png",
+   "size": [
+    32,
+    32
+   ]
+  },
+  "rock16_1": {
+   "file": "sprites_1x/asteroids/asteroid_med_1.png",
+   "size": [
+    16,
+    16
+   ]
+  },
+  "rock8_1": {
+   "file": "sprites_1x/asteroids/asteroid_small_1.png",
+   "size": [
+    8,
+    8
+   ]
+  },
+  "rock32_2": {
+   "file": "sprites_1x/asteroids/asteroid_big_2.png",
+   "size": [
+    32,
+    32
+   ]
+  },
+  "rock16_2": {
+   "file": "sprites_1x/asteroids/asteroid_med_2.png",
+   "size": [
+    16,
+    16
+   ]
+  },
+  "rock8_2": {
+   "file": "sprites_1x/asteroids/asteroid_small_2.png",
+   "size": [
+    8,
+    8
+   ]
+  },
+  "bg0_nebula": {
+   "file": "backgrounds/bg0_nebula_256.png",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "bg1_far_stars": {
+   "file": "backgrounds/bg1_far_stars_256.png",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "bg2_mid_stars": {
+   "file": "backgrounds/bg2_mid_stars_256.png",
+   "size": [
+    256,
+    256
+   ]
+  },
+  "bg3_near_stars": {
+   "file": "backgrounds/bg3_near_stars_256.png",
+   "size": [
+    256,
+    256
+   ]
+  }
+ },
+ "sheet_order": [
+  "ship_sunny_0",
+  "ship_sunny_1",
+  "ship_sky_0",
+  "ship_sky_1",
+  "ship_mint_0",
+  "ship_mint_1",
+  "enemy_bug",
+  "enemy_saucer",
+  "enemy_dart",
+  "enemy_squid",
+  "enemy_mine",
+  "enemy_jelly",
+  "boss",
+  "bullet_orb_yellow",
+  "bullet_orb_cyan",
+  "bullet_orb_pink",
+  "bullet_orb_mint",
+  "bullet_laser_yellow",
+  "bullet_laser_cyan",
+  "bullet_laser_pink",
+  "bullet_missile_yellow",
+  "bullet_missile_cyan",
+  "bullet_missile_pink",
+  "bullet_missile_mint",
+  "bullet_spark_yellow",
+  "bullet_spark_cyan",
+  "bullet_spark_pink",
+  "bullet_spark_mint",
+  "bullet_ring_yellow",
+  "bullet_ring_cyan",
+  "bullet_ring_pink",
+  "bullet_ring_mint",
+  "power_heart_0",
+  "power_heart_1",
+  "power_bolt_0",
+  "power_bolt_1",
+  "power_spread_0",
+  "power_spread_1",
+  "power_star_0",
+  "power_star_1",
+  "power_shield_0",
+  "power_shield_1",
+  "power_bomb_0",
+  "power_bomb_1",
+  "boom16_0",
+  "boom32_0",
+  "boom16_1",
+  "boom32_1",
+  "boom16_2",
+  "boom32_2",
+  "boom16_3",
+  "boom32_3",
+  "boom16_4",
+  "boom32_4",
+  "boom16_5",
+  "boom32_5",
+  "rock32_0",
+  "rock16_0",
+  "rock8_0",
+  "rock32_1",
+  "rock16_1",
+  "rock8_1",
+  "rock32_2",
+  "rock16_2",
+  "rock8_2"
+ ],
+ "sheet_cell": 34,
+ "sheet_columns": 12,
+ "animations": {
+  "thrust": "*_0,*_1 @ 90ms loop",
+  "explosion": "0..5 @ 70ms once",
+  "powerup_blink": "_0,_1 @ 300ms loop"
+ }
+}
